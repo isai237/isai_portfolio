@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>P. ISAIVANI | Personal Portfolio</title>
+
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Sticky Glass Navigation -->
+    <header id="header">
+        <nav class="navbar">
+            <div class="logo">MY PORTFOLIO</div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#career-objective">Career Objective</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#soft-skills">Soft Skills</a></li>
+                <li><a href="#languages">Languages</a></li>
+                <li style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px;">
+                    <a href="#contact">Contact</a>
+                    <button id="dark-mode-toggle" aria-label="Toggle Dark Mode">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </li>
+            </ul>
+
+            <div class="nav-controls">
+                <div class="hamburger-menu" id="hamburger-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="home-section">
+            <div class="home-left">
+                <div class="profile-image-container">
+                    <img src="assets/profile.png" alt="P. ISAIVANI Profile Image" class="profile-image">
+                </div>
+            </div>
+            <div class="home-right">
+                <h1>P. ISAIVANI</h1>
+                <h2 class="subtitle">Artificial Intelligence and Data Science Student</h2>
+                <div class="typing-container">
+                    <span class="typing-text"></span>
+                    <!-- Placeholders for animation: Python Developer, AI Enthusiast, Machine Learning Student, Data Science Learner, Cyber Security Learner -->
+                </div>
+                <p class="short-intro">I am a passionate Artificial Intelligence and Data Science student dedicated to
+                    solving complex problems through technology and continuous learning.</p>
+                <div class="hero-buttons">
+                    <a href="assets/resume.pdf" target="_blank" class="btn btn-primary">View Resume</a>
+                    <a href="assets/resume.pdf" download="P_Isaivani_Resume.pdf" class="btn btn-secondary">Download
+                        Resume</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <h2>About</h2>
+            <div class="about-cards">
+                <article class="card profile-card">
+                    <h3>Profile</h3>
+                    <p>Dedicated AI and Data Science student with a strong foundation in machine learning and data
+                        analysis. Constantly seeking to apply technical skills to real-world problems.</p>
+                </article>
+                <article id="career-objective" class="card objective-card">
+                    <h3>Career Objective</h3>
+                    <p>To leverage my knowledge in Artificial Intelligence and Data Science in a dynamic environment,
+                        contributing to innovative solutions while furthering my professional development.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education-section">
+            <h2>Education</h2>
+            <div class="timeline">
+                <article class="timeline-card">
+                    <div class="logo-placeholder"></div>
+                    <div class="timeline-content">
+                        <h3><i class="fas fa-graduation-cap"></i> College</h3>
+                        <h4>Krishnasamy College of Engineering and Technology</h4>
+                        <span class="duration">2024–2028</span>
+                        <p class="score">CGPA 8.19</p>
+                    </div>
+                </article>
+                <article class="timeline-card">
+                    <div class="logo-placeholder"></div>
+                    <div class="timeline-content">
+                        <h3><i class="fas fa-school"></i> Higher Secondary</h3>
+                        <h4>St. Anne's Girls Higher Secondary School</h4>
+                        <p class="score">75.67%</p>
+                    </div>
+                </article>
+                <article class="timeline-card">
+                    <div class="logo-placeholder"></div>
+                    <div class="timeline-content">
+                        <h3><i class="fas fa-school"></i> SSLC</h3>
+                        <h4>St. Anne's Girls Higher Secondary School</h4>
+                        <p class="score">80.8%</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <article class="skill-card"><i class="fab fa-python" style="margin-right: 8px;"></i>Python</article>
+                <article class="skill-card"><i class="fas fa-database" style="margin-right: 8px;"></i>SQL</article>
+                <article class="skill-card"><i class="fas fa-table" style="margin-right: 8px;"></i>Pandas</article>
+                <article class="skill-card"><i class="fas fa-square-root-alt" style="margin-right: 8px;"></i>NumPy
+                </article>
+                <article class="skill-card"><i class="fas fa-robot" style="margin-right: 8px;"></i>Machine Learning
+                </article>
+                <article class="skill-card"><i class="fas fa-brain" style="margin-right: 8px;"></i>Artificial
+                    Intelligence</article>
+                <article class="skill-card"><i class="fas fa-shield-alt" style="margin-right: 8px;"></i>Cyber Security
+                </article>
+                <article class="skill-card"><i class="fas fa-book" style="margin-right: 8px;"></i>Jupyter Notebook
+                </article>
+                <article class="skill-card"><i class="fas fa-code" style="margin-right: 8px;"></i>VS Code</article>
+                <article class="skill-card"><i class="fab fa-github" style="margin-right: 8px;"></i>GitHub</article>
+                <article class="skill-card"><i class="fas fa-file-word" style="margin-right: 8px;"></i>Microsoft Word
+                </article>
+                <article class="skill-card"><i class="fas fa-file-excel" style="margin-right: 8px;"></i>Microsoft Excel
+                </article>
+                <article class="skill-card"><i class="fas fa-file-powerpoint" style="margin-right: 8px;"></i>Microsoft
+                    PowerPoint</article>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="certifications-section">
+            <h2>Certifications</h2>
+            <div class="certifications-grid">
+                <article class="certification-card">
+                    <h3><i class="fas fa-certificate" style="margin-right: 8px;"></i>Python for Beginners</h3>
+                </article>
+                <article class="certification-card">
+                    <h3><i class="fas fa-certificate" style="margin-right: 8px;"></i>Technical Paper Presentation</h3>
+                </article>
+                <article class="certification-card">
+                    <h3><i class="fas fa-certificate" style="margin-right: 8px;"></i>Artificial Intelligence Seminar
+                    </h3>
+                </article>
+                <article class="certification-card">
+                    <h3><i class="fas fa-certificate" style="margin-right: 8px;"></i>Data Science Internship</h3>
+                </article>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <h3><i class="fas fa-recycle" style="margin-right: 8px;"></i>Smart Waste Management for Future
+                        Cities</h3>
+                </article>
+                <article class="project-card">
+                    <h3><i class="fas fa-chart-line" style="margin-right: 8px;"></i>Student Performance Analysis</h3>
+                </article>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="achievements-section">
+            <h2>Achievements</h2>
+            <div class="achievements-grid">
+                <article class="achievement-card"><i class="fas fa-tools" style="margin-right: 8px;"></i>Technical
+                    Workshops</article>
+                <article class="achievement-card"><i class="fas fa-file-alt" style="margin-right: 8px;"></i>Technical
+                    Paper Presentation</article>
+                <article class="achievement-card"><i class="fas fa-award" style="margin-right: 8px;"></i>Certifications
+                </article>
+                <article class="achievement-card"><i class="fas fa-book-reader"
+                        style="margin-right: 8px;"></i>Continuous Learning</article>
+                <article class="achievement-card"><i class="fas fa-users" style="margin-right: 8px;"></i>Team
+                    Collaboration</article>
+                <article class="achievement-card"><i class="fas fa-laptop-code" style="margin-right: 8px;"></i>Skill
+                    Development</article>
+            </div>
+        </section>
+
+        <!-- Soft Skills Section -->
+        <section id="soft-skills" class="soft-skills-section">
+            <h2>Soft Skills</h2>
+            <div class="soft-skills-grid">
+                <article class="soft-skill-card"><i class="fas fa-comments" style="margin-right: 8px;"></i>Communication
+                </article>
+                <article class="soft-skill-card"><i class="fas fa-users" style="margin-right: 8px;"></i>Teamwork
+                </article>
+                <article class="soft-skill-card"><i class="fas fa-puzzle-piece" style="margin-right: 8px;"></i>Problem
+                    Solving</article>
+                <article class="soft-skill-card"><i class="fas fa-clock" style="margin-right: 8px;"></i>Time Management
+                </article>
+                <article class="soft-skill-card"><i class="fas fa-sync-alt" style="margin-right: 8px;"></i>Adaptability
+                </article>
+                <article class="soft-skill-card"><i class="fas fa-lightbulb" style="margin-right: 8px;"></i>Critical
+                    Thinking</article>
+            </div>
+        </section>
+
+        <!-- Languages Section -->
+        <section id="languages" class="languages-section">
+            <h2>Languages</h2>
+            <div class="languages-grid">
+                <article class="language-card"><i class="fas fa-language" style="margin-right: 8px;"></i>Tamil</article>
+                <article class="language-card"><i class="fas fa-language" style="margin-right: 8px;"></i>English
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <h2>Contact</h2>
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <p>+91 8870648657</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <p>isaivani23apr@gmail.com</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-linkedin"></i>
+                    <p>linkedin.com/in/isaivani</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <p>Cuddalore, Tamil Nadu, India</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <p>Designed with ❤️ by P. ISAIVANI</p>
+        <p>Thanks For Visiting My Portfolio</p>
+    </footer>
+
+    <!-- Back To Top Button -->
+    <button id="back-to-top" aria-label="Back to Top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
